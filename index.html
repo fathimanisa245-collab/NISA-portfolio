@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fathima Nisa .M.T. | Computer Science & Engineering Student Portfolio</title>
+    
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Fathima Nisa .M.T. | Computer Science & Engineering Student Portfolio">
+    <meta name="description" content="Personal professional portfolio of Fathima Nisa .M.T., a passionate Computer Science and Engineering student at JCET. Explore my projects, skills, certifications, and academic journey.">
+    <meta name="keywords" content="Fathima Nisa, Fathima Nisa M.T., Computer Science, Engineering Student, Portfolio, Web Developer, AI Enthusiast, JCET, Software Developer">
+    <meta name="author" content="Fathima Nisa .M.T.">
+    <meta name="theme-color" content="#0B1120">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fathimanisa.github.io/">
+    <meta property="og:title" content="Fathima Nisa .M.T. | Computer Science & Engineering Student">
+    <meta property="og:description" content="Explore the academic and professional portfolio of Fathima Nisa .M.T., showcasing skills, certifications, and technical projects.">
+    <meta property="og:image" content="images/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://fathimanisa.github.io/">
+    <meta property="twitter:title" content="Fathima Nisa .M.T. | Computer Science & Engineering Student">
+    <meta property="twitter:description" content="Explore the academic and professional portfolio of Fathima Nisa .M.T., showcasing skills, certifications, and technical projects.">
+    <meta property="twitter:image" content="images/og-image.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Schema.org JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Fathima Nisa .M.T.",
+      "jobTitle": "Computer Science and Engineering Student",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Jawaharlal College of Engineering and Technology (JCET)",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lakkidi, Palakkad",
+          "addressRegion": "Kerala",
+          "addressCountry": "India"
+        }
+      },
+      "knowsAbout": ["Artificial Intelligence", "Web Development", "Data Structures", "Java", "C Programming", "Python", "JavaScript", "DevOps"],
+      "url": "https://fathimanisa.github.io/",
+      "sameAs": [
+        "https://github.com/fathimanisa",
+        "https://linkedin.com/in/fathimanisa"
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress-container">
+        <div id="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="#" class="logo" aria-label="Fathima Nisa Home">
+                <span class="logo-accent">&lt;</span>Fathima Nisa<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu" role="navigation">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle light and dark theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                
+                <!-- Hamburger Menu for Mobile -->
+                <button id="menu-toggle" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h2 class="hero-greeting">Hi, I'm</h2>
+                    <h1 class="hero-name">Fathima Nisa .M.T.</h1>
+                    <h3 class="hero-subtitle">Computer Science and Engineering Student</h3>
+                    
+                    <!-- Dynamic Typing Area -->
+                    <div class="typing-container">
+                        <span class="static-txt">I am a </span>
+                        <span class="typing-text" id="typing-text"></span>
+                        <span class="cursor">&nbsp;</span>
+                    </div>
+
+                    <p class="hero-description">
+                        Passionate about building software, exploring Artificial Intelligence, and developing functional web applications. Currently aiming to make an impact as a software engineer.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="hero-buttons">
+                        <a href="#resume" class="btn btn-primary"><i class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me <i class="fa-solid fa-paper-plane"></i></a>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <div class="hero-socials">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:fathimanisamt@gmail.com" aria-label="Email" class="social-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-area">
+                    <div class="image-wrapper">
+                        <!-- Circular professional profile photo placeholder -->
+                        <div class="profile-placeholder">
+                            <div class="avatar-bg">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <span class="placeholder-text">Replace with uploaded professional photo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-down-arrow">
+                <a href="#about" aria-label="Scroll down to about section">
+                    <i class="fa-solid fa-chevron-down bounce"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-main card-glass reveal">
+                        <div class="about-icon-header">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <h3>Professional Profile</h3>
+                        </div>
+                        <p class="about-objective">
+                            I am a passionate Computer Science and Engineering student who aspires to become a software engineer in a leading technology company. I enjoy learning modern technologies, solving real-world problems, and developing innovative software solutions. I am continuously improving my technical, problem-solving, and communication skills while exploring Artificial Intelligence, Web Development, Git, GitHub, and DevOps.
+                        </p>
+                    </div>
+
+                    <div class="about-details card-glass reveal">
+                        <div class="about-icon-header">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <h3>My Focus & Skills</h3>
+                        </div>
+                        <div class="focus-tags">
+                            <span class="focus-tag"><i class="fa-solid fa-check"></i> Passion for Technology</span>
+                            <span class="focus-tag"><i class="fa-solid fa-check"></i> Artificial Intelligence</span>
+                            <span class="focus-tag"><i class="fa-solid fa-check"></i> Web Development</span>
+                            <span class="focus-tag"><i class="fa-solid fa-check"></i> Software Engineering</span>
+                            <span class="focus-tag"><i class="fa-solid fa-check"></i> Continuous Learning</span>
+                            <span class="focus-tag"><i class="fa-solid fa-check"></i> Teamwork</span>
+                            <span class="focus-tag"><i class="fa-solid fa-check"></i> Leadership</span>
+                            <span class="focus-tag"><i class="fa-solid fa-check"></i> Communication</span>
+                            <span class="focus-tag"><i class="fa-solid fa-check"></i> Problem Solving</span>
+                        </div>
+
+                        <div class="languages-box">
+                            <h4><i class="fa-solid fa-language"></i> Languages</h4>
+                            <div class="lang-grid">
+                                <div class="lang-item">
+                                    <span class="lang-name">English</span>
+                                    <div class="lang-bar"><span class="lang-progress" style="width: 85%;"></span></div>
+                                </div>
+                                <div class="lang-item">
+                                    <span class="lang-name">Malayalam</span>
+                                    <div class="lang-bar"><span class="lang-progress" style="width: 100%;"></span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Education Item 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Current</div>
+                        <div class="timeline-content card-glass">
+                            <div class="timeline-icon"><i class="fa-solid fa-university"></i></div>
+                            <h3>B.Tech Computer Science & Engineering</h3>
+                            <p class="school-name">Jawaharlal College of Engineering and Technology (JCET), Lakkidi, Mangalam, Palakkad, Kerala</p>
+                            <span class="badge">Second Year</span>
+                            <p class="timeline-desc">Engaged in deep study of Algorithms, Data Structures, OOPs, Database Systems, and emerging technologies.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 - 2024</div>
+                        <div class="timeline-content card-glass">
+                            <div class="timeline-icon"><i class="fa-solid fa-school"></i></div>
+                            <h3>Higher Secondary Education</h3>
+                            <p class="school-name">AVMHSS, Chunangad, Ottapalam</p>
+                            <span class="badge">Science Stream</span>
+                            <p class="timeline-desc">Focused on Physics, Chemistry, Mathematics, and Computer Science. Laid down strong technical fundamentals.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Completed 2022</div>
+                        <div class="timeline-content card-glass">
+                            <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <h3>High School (Secondary Education)</h3>
+                            <p class="school-name">Lakshmi Narayana Vidyanikethan, Palappuram, Ottapalam</p>
+                            <span class="badge">CBSE</span>
+                            <p class="timeline-desc">Fostered early mathematical, logical thinking, science projects, and school activities.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming Skills -->
+                    <div class="skills-category-card card-glass reveal">
+                        <div class="category-title">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">C</div>
+                            <div class="skill-pill">Python</div>
+                            <div class="skill-pill">Java</div>
+                            <div class="skill-pill">HTML</div>
+                            <div class="skill-pill">CSS</div>
+                            <div class="skill-pill">JavaScript</div>
+                        </div>
+                    </div>
+
+                    <!-- Tools Skills -->
+                    <div class="skills-category-card card-glass reveal">
+                        <div class="category-title">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                            <h3>Tools & Software</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">Git</div>
+                            <div class="skill-pill">GitHub</div>
+                            <div class="skill-pill">VS Code</div>
+                        </div>
+                    </div>
+
+                    <!-- Concepts Skills -->
+                    <div class="skills-category-card card-glass reveal">
+                        <div class="category-title">
+                            <i class="fa-solid fa-gears"></i>
+                            <h3>Core Concepts</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">Artificial Intelligence</div>
+                            <div class="skill-pill">Web Development</div>
+                            <div class="skill-pill">Data Structures</div>
+                            <div class="skill-pill">Object-Oriented Programming</div>
+                            <div class="skill-pill">Version Control</div>
+                            <div class="skill-pill">DevOps Fundamentals</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Academic Projects</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card card-glass reveal">
+                        <div class="project-image-placeholder">
+                            <div class="project-placeholder-visual">
+                                <i class="fa-solid fa-comments chatbot-icon"></i>
+                                <div class="glow-effect"></div>
+                            </div>
+                            <span class="project-placeholder-text">Campus Query Chatbot</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">AI</span>
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                            <h3 class="project-title">Campus Query Chatbot</h3>
+                            <p class="project-desc">
+                                An AI-powered chatbot prototype developed to assist students by answering campus-related queries and improving access to academic and campus information.
+                            </p>
+                            <div class="project-actions">
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <a href="#" class="btn btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card card-glass reveal">
+                        <div class="project-image-placeholder">
+                            <div class="project-placeholder-visual">
+                                <i class="fa-solid fa-globe portfolio-icon"></i>
+                                <div class="glow-effect"></div>
+                            </div>
+                            <span class="project-placeholder-text">Personal Portfolio Website</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                            <h3 class="project-title">Personal Portfolio Website</h3>
+                            <p class="project-desc">
+                                A responsive portfolio website developed using HTML, CSS, and JavaScript to showcase skills, projects, certifications, and achievements.
+                            </p>
+                            <div class="project-actions">
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <a href="#" class="btn btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="certs-grid">
+                    <!-- Certificate 1 -->
+                    <div class="cert-card card-glass reveal">
+                        <div class="cert-image-placeholder">
+                            <div class="cert-pattern">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                            <span class="cert-placeholder-text">CSI Tech Facilitation Certificate</span>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Tech facilitation</h3>
+                            <p class="cert-org"><i class="fa-solid fa-building-columns"></i> Computer Society of India JCET Student Chapter</p>
+                            <div class="cert-footer">
+                                <span class="cert-date"><i class="fa-regular fa-calendar-days"></i> 2025</span>
+                                <a href="#" class="btn btn-text">View Certificate <i class="fa-solid fa-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="cert-card card-glass reveal">
+                        <div class="cert-image-placeholder">
+                            <div class="cert-pattern">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+                            <span class="cert-placeholder-text">Yuva AI for All Certificate</span>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Yuva AI for All</h3>
+                            <p class="cert-org"><i class="fa-solid fa-building-columns"></i> Government of India / Partner Org</p>
+                            <div class="cert-footer">
+                                <span class="cert-date"><i class="fa-regular fa-calendar-days"></i> 2024</span>
+                                <a href="#" class="btn btn-text">View Certificate <i class="fa-solid fa-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="cert-card card-glass reveal">
+                        <div class="cert-image-placeholder">
+                            <div class="cert-pattern">
+                                <i class="fa-solid fa-flask"></i>
+                            </div>
+                            <span class="cert-placeholder-text">NSITE Tech Fest Certificate</span>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">NSITE 2025 Participation</h3>
+                            <p class="cert-org"><i class="fa-solid fa-building-columns"></i> National Level Tech Fest</p>
+                            <div class="cert-footer">
+                                <span class="cert-date"><i class="fa-regular fa-calendar-days"></i> 2025</span>
+                                <a href="#" class="btn btn-text">View Certificate <i class="fa-solid fa-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 4 -->
+                    <div class="cert-card card-glass reveal">
+                        <div class="cert-image-placeholder">
+                            <div class="cert-pattern">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <span class="cert-placeholder-text">K-DISK YIP Recognition Certificate</span>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Young Innovative Program(YIP)</h3>
+                            <p class="cert-org"><i class="fa-solid fa-building-columns"></i> K-DISK (Idea Recognition)</p>
+                            <div class="cert-footer">
+                                <span class="cert-date"><i class="fa-regular fa-calendar-days"></i> 2024</span>
+                                <a href="#" class="btn btn-text">View Certificate <i class="fa-solid fa-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section section-padding alt-bg text-center">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Key Milestones</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card card-glass reveal">
+                        <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="stat-number" data-target="2">0</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+
+                    <div class="stat-card card-glass reveal">
+                        <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <h3 class="stat-number" data-target="4">0</h3>
+                        <p class="stat-label">Certificates Earned</p>
+                    </div>
+
+                    <div class="stat-card card-glass reveal">
+                        <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h3 class="stat-number" data-target="10">0</h3>
+                        <p class="stat-label">Technical Skills</p>
+                    </div>
+
+                    <div class="stat-card card-glass reveal">
+                        <div class="stat-icon"><i class="fa-solid fa-forward-step"></i></div>
+                        <h3 class="stat-journey">Continuous</h3>
+                        <p class="stat-label">Learning Journey</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">My Resume</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="resume-wrapper reveal">
+                    <div class="resume-preview-container card-glass">
+                        <!-- Mockup resume UI -->
+                        <div class="resume-placeholder-sheet">
+                            <div class="mock-header">
+                                <div class="mock-line-title"></div>
+                                <div class="mock-line-subtitle"></div>
+                            </div>
+                            <div class="mock-body">
+                                <div class="mock-column">
+                                    <div class="mock-line long"></div>
+                                    <div class="mock-line medium"></div>
+                                    <div class="mock-line short"></div>
+                                </div>
+                                <div class="mock-column">
+                                    <div class="mock-line long"></div>
+                                    <div class="mock-line medium"></div>
+                                    <div class="mock-line long"></div>
+                                </div>
+                            </div>
+                            <div class="placeholder-overlay">
+                                <i class="fa-regular fa-file-pdf pdf-overlay-icon"></i>
+                                <span class="placeholder-instruction">Replace with uploaded PDF resume.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="resume-action text-center">
+                        <p class="resume-cta-text">Would you like to view my complete academic credentials and qualifications? Download my updated CV.</p>
+                        <a href="resume/resume.pdf" download class="btn btn-primary btn-lg"><i class="fa-solid fa-download"></i> Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-cards-area reveal">
+                        <!-- Email Card -->
+                        <div class="contact-card card-glass">
+                            <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-card-content">
+                                <h3>Email</h3>
+                                <a href="mailto:fathimanisamt@gmail.com">fathimanisamt@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- LinkedIn Card -->
+                        <div class="contact-card card-glass">
+                            <div class="contact-card-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div class="contact-card-content">
+                                <h3>LinkedIn</h3>
+                                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">linkedin.com/in/fathimanisa</a>
+                            </div>
+                        </div>
+
+                        <!-- GitHub Card -->
+                        <div class="contact-card card-glass">
+                            <div class="contact-card-icon"><i class="fa-brands fa-github"></i></div>
+                            <div class="contact-card-content">
+                                <h3>GitHub</h3>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/fathimanisa</a>
+                            </div>
+                        </div>
+
+                        <!-- Location Card -->
+                        <div class="contact-card card-glass">
+                            <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-card-content">
+                                <h3>Location</h3>
+                                <span>Kerala, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-area card-glass reveal">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="form-name">Name</label>
+                                    <input type="text" id="form-name" placeholder="John Doe" required>
+                                    <span class="error-msg">Name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Email</label>
+                                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                                    <span class="error-msg">Enter a valid email address</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" placeholder="Collaboration Inquiry" required>
+                                <span class="error-msg">Subject is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Write your message here..." required></textarea>
+                                <span class="error-msg">Message is required</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                        
+                        <div id="form-status" class="form-status-alert"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">&lt;Fathima Nisa /&gt;</a>
+                <p>Computer Science and Engineering Student. Continuous learner, aspiring software engineer, and technology enthusiast.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-socials-column">
+                <h3>Connect With Me</h3>
+                <div class="footer-social-icons">
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:fathimanisamt@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Fathima Nisa .M.T. All rights reserved. Designed with <i class="fa-solid fa-heart accent-pulse"></i> &amp; Vanilla JS.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to top" class="back-to-top-btn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>

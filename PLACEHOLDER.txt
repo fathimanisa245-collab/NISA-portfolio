@@ -1,0 +1,1 @@
+Place your professional PDF resume here. Name the file "resume.pdf" to match the default download link in index.html.
